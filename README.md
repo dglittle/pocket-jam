@@ -1,5 +1,7 @@
 # Pocket Jam · Moonlight Grove
 
+**[Play Pocket Jam](https://dglittle.github.io/pocket-jam/)** · [Download for offline play](https://github.com/dglittle/pocket-jam/releases/latest/download/Pocket-Jam.zip)
+
 <picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="docs/moonlight-grove.png">
   <img src="docs/pocket-jam.webp" width="720" alt="A tiny band playing under string lights. The musicians take turns as the camera pans across the stage.">
@@ -24,7 +26,7 @@ Try *Gods Defeat You* with Lumi on electronic pads. Switch to Bo halfway through
 
 Open the heart menu and choose **Copy link** on the web or **Copy code** offline. A friend can open the link or use **Enter code** in their heart menu. The song opens paused at the beginning with the same players, empty seats and vocal setting. Saved favorites stay untouched.
 
-Try `PJ8-1111` for *Wave Pass* with Lumi, Greg and Kit.
+Try `PJ8-1111` for [*Wave Pass*](https://dglittle.github.io/pocket-jam/#jam=PJ8-1111) with Lumi, Greg and Kit.
 
 ## How it works
 
